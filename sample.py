@@ -36,7 +36,7 @@ class Book:
 # 2. Standalone Functions
 def filter_available_books(book_list: list[Book]) -> list[Book]:
     """Returns a list of books that are currently available."""
-    return [book for book in book_list if not book.is_checked_out]
+    return [book for book in book_list]
 
 
 def calculate_total_pages(book_list: list[Book]) -> int:
